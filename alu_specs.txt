@@ -10,5 +10,6 @@ SALIDAS:
   - flag_carry
 OPERACIONES:
   000 - Suma (A + B)
- 001 - Resta (A - B)
- 
+  001 - Resta (A - B)
+  010 - AND (A & B)
+  011 - OR  (A | B)
