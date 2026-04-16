@@ -7,6 +7,7 @@ ENTRADAS:
 SALIDAS:
   - resultado [7:0]
   - flag_zero
+  - flag_carry
 OPERACIONES:
   000 - Suma (A + B)
  001 - Resta (A - B)
