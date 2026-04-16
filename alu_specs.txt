@@ -1,0 +1,12 @@
+MÓDULO: alu_basica
+DESCRIPCIÓN: ALU de 8 bits con operaciones aritméticas y lógicas
+ENTRADAS:
+  - operando_a [7:0]
+  - operando_b [7:0]
+  - opcode [2:0]
+SALIDAS:
+  - resultado [7:0]
+  - flag_zero
+OPERACIONES:
+  000 - Suma (A + B)
+ 001 - Resta (A - B)
