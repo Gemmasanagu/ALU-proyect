@@ -1,0 +1,5 @@
+notas_laboratorio.txt
+*.vcd
+*.out
+__pycache__/
+build/
