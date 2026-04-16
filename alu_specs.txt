@@ -10,3 +10,4 @@ SALIDAS:
 OPERACIONES:
   000 - Suma (A + B)
  001 - Resta (A - B)
+ 

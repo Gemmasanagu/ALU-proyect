@@ -1,0 +1,18 @@
+[1mdiff --git a/alu_specs.txt b/alu_specs.txt[m
+[1mindex e69de29..73b8108 100644[m
+[1m--- a/alu_specs.txt[m
+[1m+++ b/alu_specs.txt[m
+[36m@@ -0,0 +1,12 @@[m
+[32m+[m[32mMÓDULO: alu_basica[m
+[32m+[m[32mDESCRIPCIÓN: ALU de 8 bits con operaciones aritméticas y lógicas[m
+[32m+[m[32mENTRADAS:[m
+[32m+[m[32m  - operando_a [7:0][m
+[32m+[m[32m  - operando_b [7:0][m
+[32m+[m[32m  - opcode [2:0][m
+[32m+[m[32mSALIDAS:[m
+[32m+[m[32m  - resultado [7:0][m
+[32m+[m[32m  - flag_zero[m
+[32m+[m[32mOPERACIONES:[m
+[32m+[m[32m  000 - Suma (A + B)[m
+[32m+[m[32m 001 - Resta (A - B)[m
+\ No newline at end of file[m
