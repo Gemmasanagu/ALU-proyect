@@ -13,3 +13,4 @@ OPERACIONES:
   001 - Resta (A - B)
   010 - AND (A & B)
   011 - OR  (A | B)
+  101 - Shift Left (A << 1)
